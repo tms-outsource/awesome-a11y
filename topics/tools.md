@@ -106,6 +106,7 @@
 |[Tanaguru Contrast Finder](http://contrast-finder.tanaguru.com/?lang=en)|Contrast finder that suggests a valid color range
 |[Smart Color Contrast Assistant](https://www.thecolorcontrastchecker.com)| Free, no-login WCAG contrast checker with ML-based accessible color suggestions. Also available as a [Figma plugin](https://www.figma.com/community/plugin/1548100074928472068)|
 |[Who Can use](https://whocanuse.com/)||
+|[Clearsight](https://tms-outsource.com/t/clearsight/)|Free, open-source VS Code theme where every syntax color, comments included, meets WCAG AA contrast, checked in CI. The default variant keeps syntax colors distinct under color blindness simulation.|
 
 ### Validators
 
